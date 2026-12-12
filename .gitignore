@@ -1,0 +1,17 @@
+# Big raw data and generated files (download with the scripts instead)
+data/raw/
+data/processed/*
+!data/processed/class_counts.csv
+!data/processed/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
