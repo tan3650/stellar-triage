@@ -1,0 +1,28 @@
+Held-out test stars: 2,048
+accuracy 0.863 | macro-F1 0.848
+log-loss  raw 0.469 -> calibrated 0.422
+ECE       raw 0.070 -> calibrated 0.035  (lower = honest confidence)
+
+              precision    recall  f1-score   support
+
+       BYDra      0.607     0.784     0.684       199
+         CEP      0.857     0.965     0.907       198
+       CEPII      0.800     0.606     0.690        66
+        DSCT      0.955     0.965     0.960       198
+          EA      0.944     0.944     0.944       197
+          EW      0.896     0.869     0.883       199
+        Mira      0.960     0.970     0.965       198
+          RR      0.943     0.914     0.928       198
+         RRc      0.931     0.950     0.940       199
+       RSCVN      0.611     0.404     0.486       198
+          SR      0.931     0.949     0.940       198
+
+    accuracy                          0.863      2048
+   macro avg      0.858     0.847     0.848      2048
+weighted avg      0.861     0.863     0.858      2048
+
+Expected accuracy at real sky class proportions: 0.834  (balanced-test accuracy above is 0.863)
+
+confidence >= 0.5: 96.5% of stars, 88.1% correct
+confidence >= 0.7: 77.8% of stars, 94.2% correct
+confidence >= 0.9: 53.7% of stars, 98.4% correct
